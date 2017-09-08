@@ -1,6 +1,6 @@
 # things to do
 
-- [ ] stalonetray setup with colors
+- [x] stalonetray setup with colors
 - [ ] move home to /etc
 - [ ] notifications
 - [ ] workspace numbers in status bar
