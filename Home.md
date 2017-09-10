@@ -10,3 +10,5 @@
 - [ ] lock screen
 - [ ] pulseaudio
 - [x] xterm setup
+- [ ] .nanorc
+- [ ] .vimrc
