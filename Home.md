@@ -4,6 +4,7 @@
 - [x] move home to /etc
 - [x] notifications
 - [ ] workspace numbers in status bar
+- [ ] xclock in status bar
 - [ ] notion fonts
 - [ ] notion colors
 - [ ] lock screen
