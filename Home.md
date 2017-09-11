@@ -12,3 +12,4 @@
 - [x] xterm setup
 - [ ] .nanorc
 - [ ] .vimrc
+- [ ] upgrade obnam
