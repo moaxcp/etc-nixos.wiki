@@ -3,7 +3,7 @@
 - [x] stalonetray setup with colors
 - [x] move home to /etc
 - [x] notifications
-- [ ] workspace numbers in status bar
+- [x] workspace numbers in status bar
 - [ ] xclock in status bar
 - [ ] notion fonts
 - [ ] notion colors
