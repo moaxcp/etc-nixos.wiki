@@ -1,8 +1,8 @@
 remotes
 
-channels
-nixpkgs
-origin
+* channels https://github.com/NixOS/nixpkgs-channels
+* nixpkgs https://github.com/NixOS/nixpkgs
+* origin your fork
 
 Sync with upstream master
 
