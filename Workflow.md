@@ -9,7 +9,7 @@ Sync with upstream master
 ```
 git fetch nixpkgs
 git checkout master
-git reset --hard upstream/master  
+git reset --hard nixpkgs/master  
 git push origin master --force 
 ```
 
