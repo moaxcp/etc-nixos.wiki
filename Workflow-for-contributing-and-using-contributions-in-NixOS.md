@@ -13,7 +13,7 @@ git reset --hard nixpkgs/master
 git push origin master --force 
 ```
 
-`fetch channels`
+`git fetch channels`
 
 get current commit for NixOS
 
@@ -29,4 +29,9 @@ delete local branch
 checkout commit from nixos
 
 `git checkout -b local 7eb1a42de4`
+
+update files
+
+branch off master and cherry-pick changes into new branch (usually name of package being updated)
+commit messages must match contributing standards.
 
