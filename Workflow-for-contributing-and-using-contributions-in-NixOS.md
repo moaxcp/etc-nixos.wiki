@@ -35,3 +35,6 @@ update files
 branch off master and cherry-pick changes into new branch (usually name of package being updated)
 commit messages must match contributing standards.
 
+`nix-build -A name`
+
+From the top level of nixpkgs repo this will build your changes.
