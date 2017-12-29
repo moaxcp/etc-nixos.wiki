@@ -8,8 +8,11 @@
 - [ ] notion fonts
 - [ ] notion colors
 - [ ] lock screen
-- [ ] pulseaudio
 - [x] xterm setup
 - [ ] .nanorc
 - [ ] .vimrc
 - [ ] upgrade obnam
+- [ ] pulse audio with controls in stalonetray
+- [ ] dropbox
+- [ ] printers
+- [ ] nvidia drivers
