@@ -1,10 +1,26 @@
-remotes
+The workflow for nixpkgs is quite unique and powerful. If you already have a fork skip to syncing with nixpkgs.
 
-* channels https://github.com/NixOS/nixpkgs-channels
-* nixpkgs https://github.com/NixOS/nixpkgs
-* origin your fork
+First create a fork of the repo.
 
-Sync with upstream master
+```
+git clone https://github.com/moaxcp/nixpkgs.git
+```
+
+next add two remotes
+
+```
+john@n1 ~/p/nixpkgs (master)> git remote add channels git://github.com/NixOS/nixpkgs-channels.git
+john@n1 ~/p/nixpkgs (master)> git remote add nixpkgs https://github.com/NixOS/nixpkgs.git
+john@n1 ~/p/nixpkgs (master)> git remote -v
+channels        git://github.com/NixOS/nixpkgs-channels.git (fetch)
+channels        git://github.com/NixOS/nixpkgs-channels.git (push)
+nixpkgs https://github.com/NixOS/nixpkgs.git (fetch)
+nixpkgs https://github.com/NixOS/nixpkgs.git (push)
+origin  https://github.com/moaxcp/nixpkgs.git (fetch)
+origin  https://github.com/moaxcp/nixpkgs.git (push)
+```
+
+Sync with nixpkgs/master
 
 ```
 git fetch nixpkgs
@@ -12,6 +28,8 @@ git checkout master
 git reset --hard nixpkgs/master  
 git push origin master --force 
 ```
+
+Then fetch channels
 
 `git fetch channels`
 
