@@ -1,18 +1,19 @@
 # things to do
 
+- [ ] home manager
 - [x] stalonetray setup with colors
-- [x] move home to /etc
 - [x] notifications
 - [x] workspace numbers in status bar
 - [ ] xclock in status bar
 - [ ] notion fonts
 - [ ] notion colors
 - [ ] lock screen
-- [x] xterm setup
+- [ ] xterm setup fix double click
 - [ ] .nanorc
 - [ ] .vimrc
-- [ ] upgrade obnam
+- [x] upgrade obnam
+- [ ] replace obnam
 - [ ] pulse audio with controls in stalonetray
 - [ ] dropbox
-- [ ] printers
+- [x] printers
 - [ ] nvidia drivers
