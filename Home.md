@@ -8,7 +8,7 @@
 - [ ] notion fonts
 - [ ] notion colors
 - [ ] lock screen
-- [ ] xterm setup fix double click
+- [x] xterm setup fix double click
 - [ ] .nanorc
 - [ ] .vimrc
 - [x] upgrade obnam
