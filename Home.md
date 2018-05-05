@@ -4,7 +4,6 @@
 - [x] stalonetray setup with colors
 - [x] notifications
 - [x] workspace numbers in status bar
-- [ ] xclock in status bar
 - [ ] notion fonts
 - [ ] notion colors
 - [ ] lock screen
