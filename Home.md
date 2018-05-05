@@ -4,6 +4,7 @@
 - [x] stalonetray setup with colors
 - [x] notifications
 - [x] workspace numbers in status bar
+- [ ] thunar has no icons
 - [ ] notion fonts
 - [ ] notion colors
 - [ ] lock screen
