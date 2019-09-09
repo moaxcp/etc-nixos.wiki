@@ -10,7 +10,7 @@
 - [ ] lock screen
 - [x] xterm setup fix double click
 - [ ] .nanorc
-- [ ] .vimrc
+- [x] .vimrc
 - [x] upgrade obnam
 - [x] replace obnam
 - [ ] pulse audio with controls in stalonetray
