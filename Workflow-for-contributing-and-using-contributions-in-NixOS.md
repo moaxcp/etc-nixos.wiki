@@ -55,4 +55,8 @@ commit messages must match contributing standards.
 
 `nix-build -A name`
 
-From the top level of nixpkgs repo this will build your changes.
+From the top level of nixpkgs repo this will build your changes and place the results in the results dir.
+
+`nix-env -f . -iA name`
+
+This will install the package on your system.
