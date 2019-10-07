@@ -60,3 +60,11 @@ From the top level of nixpkgs repo this will build your changes and place the re
 `nix-env -f . -iA name`
 
 This will install the package on your system.
+
+Create new branch from master
+
+```
+git checkout master
+git branch -b package-name
+git cherry-pick hash
+```
