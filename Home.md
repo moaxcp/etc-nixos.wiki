@@ -8,12 +8,18 @@
 - [ ] notion fonts
 - [ ] notion colors
 - [ ] lock screen
-- [x] xterm setup fix double click
-- [ ] .nanorc
 - [x] .vimrc
 - [x] upgrade obnam
 - [x] replace obnam
 - [ ] pulse audio with controls in stalonetray
-- [ ] dropbox
+- [x] dropbox
 - [x] printers
-- [ ] nvidia drivers
+- [x] nvidia drivers
+- [x] support to install unstable packages
+- [x] support for nur packages
+- [ ] setup git with ssh key for root and john
+- [ ] setup sudu for john
+- [ ] make vim the default editor
+- [ ] setup environment with .screenrc for nix-etc and nur
+- [ ] setup xterm
+- [ ] setup xdm
