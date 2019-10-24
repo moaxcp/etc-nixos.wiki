@@ -24,4 +24,4 @@
 - [ ] setup xterm
 - [ ] setup xdm
 - [ ] update idea-community
-- [ ] optimize nix store https://nixos.wiki/wiki/Storage_optimization
+- [ ] optimize nix store https://nixos.wiki/wiki/Storage_optimization `nix.optimise.automatic = true;`
