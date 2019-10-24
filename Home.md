@@ -23,3 +23,5 @@
 - [ ] setup environment with .screenrc for nix-etc and nur
 - [ ] setup xterm
 - [ ] setup xdm
+- [ ] update idea-community
+- [ ] optimize nix store https://nixos.wiki/wiki/Storage_optimization
